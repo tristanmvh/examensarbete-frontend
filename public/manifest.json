@@ -1,0 +1,36 @@
+{
+    "short_name": "Post-it",
+    "name": "Postit-it lappar",
+    "icons": [
+        {
+            "src": "/favicon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/favicon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "display": "standalone",
+    "start_url": "https://examensarbete.trille.nu",
+    "theme_color": "white",
+    "background_color": "white",
+    "screenshots": [
+        {
+            "src": "desktop-screenshot.png",
+            "sizes": "1312x943",
+            "type": "image/png",
+            "form_factor": "wide",
+            "label": "Desktop"
+        },
+        {
+            "src": "mobile-screenshot.png",
+            "sizes": "563x1218",
+            "type": "image/png",
+            "form_factor": "narrow",
+            "label": "Mobile"
+        }
+    ]
+}
